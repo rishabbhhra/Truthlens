@@ -1,13 +1,6 @@
 import React, { useState } from 'react';
-import { Moon, Sun, Sliders, User, Github, Info } from 'lucide-react';
+import { Moon, Sun, Sliders, Github, Info } from 'lucide-react';
 import { useTheme } from '../ThemeContext';
-
-const TEAM = [
-  { name: 'Rishabh Raj', role: 'Lead Engineer & AI Architect', github: 'rishabbhhra' },
-  { name: 'Kunal Kumar',  role: 'ML Research & Evaluation',     github: '' },
-  { name: 'Deepika',      role: 'Frontend Development',          github: '' },
-  { name: 'Anjali Singh', role: 'Data & Backend Engineering',    github: '' },
-];
 
 const MODEL_DEFAULTS = [
   { key: 'α (Classification)', desc: 'Weight of text classification logits in final verdict', default: 0.4 },
@@ -91,28 +84,6 @@ export default function SettingsPage() {
         </div>
       </Section>
 
-      <Section title="Team">
-        <div className="tl-card" style={{ padding: '0.5rem 0' }}>
-          {TEAM.map((member, i) => (
-            <div key={i} style={{
-              display: 'flex', alignItems: 'center', gap: '0.75rem',
-              padding: '0.85rem 1.25rem',
-              borderBottom: i < TEAM.length - 1 ? '1px solid var(--color-border)' : 'none'
-            }}>
-              <div style={{
-                width: '34px', height: '34px', borderRadius: '50%',
-                background: 'var(--color-blue-tint)', display: 'flex', alignItems: 'center', justifyContent: 'center'
-              }}>
-                <User size={16} style={{ color: 'var(--color-blue)' }} />
-              </div>
-              <div>
-                <p style={{ fontWeight: 600, fontSize: '0.88rem', color: 'var(--color-text-primary)' }}>{member.name}</p>
-                <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>{member.role}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </Section>
     </div>
   );
 }
