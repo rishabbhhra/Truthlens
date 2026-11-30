@@ -7,7 +7,7 @@ import {
   ShieldCheck, LayoutDashboard, Plus, Clock, BookmarkCheck,
   Image, Database, BarChart2, Settings, HelpCircle,
   ChevronLeft, ChevronRight, Sun, Moon, Wifi, WifiOff,
-  Menu, X, ExternalLink,
+  Menu, X, ExternalLink, ScanSearch,
 } from 'lucide-react';
 import { useTheme } from '../ThemeContext';
 import { SectionLabel, Divider } from './ui';
@@ -20,9 +20,10 @@ const NAV = {
     { id: 'saved',       label: 'Saved Reports',         icon: BookmarkCheck },
   ],
   INTELLIGENCE: [
-    { id: 'forensics',   label: 'Image Forensics',       icon: Image },
-    { id: 'evidence',    label: 'Evidence Explorer',     icon: Database },
-    { id: 'benchmarks',  label: 'Analytics',             icon: BarChart2 },
+    { id: 'reverse-image', label: 'Reverse Image Search', icon: ScanSearch },
+    { id: 'forensics',     label: 'Image Forensics',      icon: Image },
+    { id: 'evidence',      label: 'Evidence Explorer',    icon: Database },
+    { id: 'benchmarks',    label: 'Analytics',            icon: BarChart2 },
   ],
   GENERAL: [
     { id: 'settings',    label: 'Settings',              icon: Settings },

@@ -9,6 +9,7 @@ import HistoryPage           from './pages/HistoryPage';
 import SavedReportsPage      from './pages/SavedReportsPage';
 import EvidenceExplorerPage  from './pages/EvidenceExplorerPage';
 import BenchmarksPage        from './pages/BenchmarksPage';
+import ReverseImageSearchPage from './pages/ReverseImageSearchPage';
 import SettingsPage          from './pages/SettingsPage';
 import HelpPage              from './pages/HelpPage';
 
@@ -77,6 +78,8 @@ function AppShell() {
         );
       case 'saved':
         return <SavedReportsPage />;
+      case 'reverse-image':
+        return <ReverseImageSearchPage />;
       case 'evidence':
         return <EvidenceExplorerPage />;
       case 'benchmarks':

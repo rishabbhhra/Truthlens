@@ -10,6 +10,7 @@ from .routes.analyze import router as analyze_router
 from .routes.retrieval import router as retrieval_router
 from .routes.audit import router as audit_router
 from .routes.benchmark import router as benchmark_router
+from .routes.reverse_image import router as reverse_image_router
 
 app = FastAPI(
     title=settings.project_name,
@@ -37,6 +38,7 @@ app.include_router(analyze_router, prefix="/api")
 app.include_router(retrieval_router, prefix="/api")
 app.include_router(audit_router, prefix="/api")
 app.include_router(benchmark_router, prefix="/api")
+app.include_router(reverse_image_router, prefix="/api")
 
 if DIST_DIR.exists():
     app.mount("/assets", StaticFiles(directory=DIST_DIR / "assets"), name="assets")
@@ -65,6 +67,7 @@ def read_root(request: Request):
             "retrieve_evidence": "/api/v1/retrieve-evidence",
             "leakage_audit": "/api/v1/audit/leakage",
             "benchmarks": "/api/v1/benchmark/summary",
+            "reverse_image": "/api/v1/reverse-image/analyze",
             "health": "/api/v1/health"
         }
     }
